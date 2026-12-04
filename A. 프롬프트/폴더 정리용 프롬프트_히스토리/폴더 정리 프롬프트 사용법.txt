@@ -1,0 +1,22 @@
+폴더 정리 프롬프트 사용법
+
+
+=== CLAUDE 기준 ===
+
+1. 정리를 원하는 폴더에 본 폴더의 CLAUDE.md, sort_template.txt를 복사해 넣는다.
+
+(e.g. "C:\Users\Desktop" 을 정리하고 싶다면, "C:\Users\Desktop"에 CLAUDE.md를 놓는다.)
+
+2. 폴더 정리 프롬프트_(날짜).txt를 연다. (최신 날짜 기준 권장)
+
+3. 해당 텍스트 파일 최하단의 "## 사용자 성향" 밑에 해당 양식을 바탕으로 자신이 원하는 분류 기준을 써 넣는다.
+
+4. CLAUDE Desktop에서 New Task 탭을 클릭해 새 작업을 준비한다.
+
+5. 중앙 화면의 Work in a project 드롭다운을 열어, 정리를 원하는 폴더를 지정한다.
+
+(e.g. "C:\Users\Desktop" 을 정리하고 싶다면, "C:\Users\Desktop"를 선택한다.)
+
+6. 사용할 모델을 결정한다. (Sonnet 4.6 혹은 Opus 4.6 권장. Opus 4.6은 More Models에 있음.)
+
+7. 중앙 채팅 창에 폴더 정리 프롬프트 텍스트 파일 내부 내용 전체를 입력하고 채팅을 시작한다.
